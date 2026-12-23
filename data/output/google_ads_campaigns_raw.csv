@@ -1,17 +1,17 @@
 campaign,channel,status,daily_budget,spend_7d,spend_30d,conv_value_7d,conv_value_30d
 Brand Protect,2,2,1500.0,2538.37,10878.74,31215.08,133778.89
-PMax - New - Supraveghere Video,10,2,10000.0,27744.79,118906.25,176934.5,758290.71
+PMax - New - Supraveghere Video,10,2,10000.0,27744.84,118906.45,177120.88,759089.49
 PMax - New - FotoVoltaice/Solare,10,2,2000.0,646.09,2768.95,6114.16,26203.53
-PMax - New - Automatizari Porti,10,2,4500.0,9333.55,40000.94,55239.83,236742.13
-PMax - New - Interfoane,10,2,1800.0,3310.05,14185.94,36358.44,155821.88
+PMax - New - Automatizari Porti,10,2,4500.0,9333.57,40001.0,55239.83,236742.13
+PMax - New - Interfoane,10,2,1800.0,3310.79,14189.1,36358.44,155821.88
 PMax - New - Sisteme Alarma,10,2,1800.0,1611.26,6905.42,16885.07,72364.58
-PMax - New - SmartHome,10,2,2000.0,3611.8,15479.15,44149.96,189214.11
+PMax - New - SmartHome,10,2,2000.0,3612.1,15480.42,44149.96,189214.11
 PMax - Purchase - Accesorii,10,2,3300.0,6325.05,27107.37,64436.39,276155.96
 NEW - DSA - Supraveghere - No Accesories,2,2,1000.0,2122.78,9097.61,11605.48,49737.77
 NEW - DSA - Automatizari Porti - No Accesories,2,2,2000.0,350.01,1500.03,3589.72,15384.5
-DGen - Automatizari + ViewThrough Conversions from 01.07.26,14,2,500.0,1756.86,7529.42,8242.61,35325.46
+DGen - Automatizari + ViewThrough Conversions from 01.07.26,14,2,500.0,1756.87,7529.42,8242.61,35325.46
 June 2024 - Search - Automatizari - tROAS + AiMax,2,2,3000.0,464.22,1989.5,4350.58,18645.36
-PMax - Catch All - Shopping Only - No  Brand - Low tROAS,10,2,3300.0,4326.85,18543.63,57045.1,244478.98
+PMax - Catch All - Shopping Only - No  Brand - Low tROAS,10,2,3300.0,4327.38,18545.91,57116.03,244782.97
 June 2024 - Search - Accesorii Supraveghere - tROAS + AiMax,2,2,3000.0,883.56,3786.7,4292.43,18396.12
 June 2024 - Search - Supraveghere + Brands - tROAS,2,2,3000.0,707.33,3031.4,5355.58,22952.5
 June 2024 - Search - Supraveghere - Generic - tROAS + AIMax - test 19.03.26,2,2,4000.0,1431.8,6136.29,6098.23,26135.28
@@ -21,17 +21,17 @@ June 2024 - Search - Alarme - tROAS,2,2,2000.0,15.52,66.52,0.0,0.0
 June 2024 - Search - Acces Pontaj - tROAS,2,2,2000.0,7.26,31.09,0.0,0.0
 June 2024 - Search - Sonorizari - tROAS,2,2,1000.0,4.09,17.51,0.0,0.0
 June 2024 - Search - Smart Home - tROAS,2,2,300.0,5.54,23.75,32.9,140.98
-PMax - New - Alarme antiincendiu,10,2,1100.0,3256.13,13954.86,23318.73,99937.42
+PMax - New - Alarme antiincendiu,10,2,1100.0,3256.43,13956.14,23324.45,99961.92
 PMax - New - Control Acces,10,2,1000.0,3130.24,13415.34,32742.95,140326.91
-PMax - New - Accesorii Supraveghere,10,2,3300.0,20766.23,88998.12,188382.41,807353.19
-PMax - New - Kituri Supraveghere,10,2,2500.0,7210.02,30900.1,38564.08,165274.65
-PMax - New - Sonorizari,10,2,500.0,1841.41,7891.74,20271.63,86878.43
+PMax - New - Accesorii Supraveghere,10,2,3300.0,20766.23,88998.15,188894.13,809546.26
+PMax - New - Kituri Supraveghere,10,2,2500.0,7210.09,30900.4,38564.08,165274.65
+PMax - New - Sonorizari,10,2,500.0,1841.41,7891.74,20355.79,87239.08
 DGen - All other categories,14,2,350.0,140.13,600.56,766.55,3285.22
-DGen - Supraveghere,14,2,700.0,2461.1,10547.56,10501.79,45007.66
+DGen - Supraveghere,14,2,700.0,2461.17,10547.87,10501.79,45007.66
 PMax - Scule si Unelte,10,2,4000.0,2182.69,9354.37,21909.7,93898.71
-PMax - Poor Products - Shopping - LOW ROAS,10,2,1400.0,6894.31,29547.02,74436.91,319015.34
+PMax - Poor Products - Shopping - LOW ROAS,10,2,1400.0,6894.63,29548.42,74541.87,319465.16
 DGen - RMKT - BF Promo,14,2,600.0,0.0,0.0,0.0,0.0
 PMax - Promo BF 2025 - Shopping Only,10,2,1800.0,0.0,0.0,0.0,0.0
-PMax - Top Products last 14 days - Feed Only,10,2,2000.0,9208.03,39463.0,74108.15,317606.35
-DGen - Promo - NO RMKT - tROAS - PUR,14,2,150.0,929.02,3981.52,2029.34,8697.16
+PMax - Top Products last 14 days - Feed Only,10,2,2000.0,9208.53,39465.12,74349.94,318642.59
+DGen - Promo - NO RMKT - tROAS - PUR,14,2,150.0,929.06,3981.68,2029.34,8697.16
 DGen - RMKT Only Audiences,14,2,500.0,3399.13,14567.69,12477.62,53475.52
