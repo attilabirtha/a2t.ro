@@ -1,24 +1,24 @@
 campaign,channel,current_budget,recommended_budget,recommendation,priority,reason,report_date,roas_30d,spend_30d,spend_mtd_est,conv_value_30d
-DGen - Promo - NO RMKT - tROAS - PUR,14,150.0,120.0,Reduce 20%,2,ROAS sub 2.5.,2026-12-24,2.331,4119.59,3189.36,9601.63
+DGen - Promo - NO RMKT - tROAS - PUR,14,150.0,120.0,Reduce 20%,2,ROAS sub 2.5.,2026-12-24,2.377,4119.38,3189.2,9791.63
 June 2024 - Search - Supraveghere - Generic - tROAS + AIMax - test 19.03.26,2,4000.0,3400.0,Reduce 15%,3,ROAS intre 2.5 si 4.0.,2026-12-24,3.954,6036.12,4673.13,23868.28
-DGen - RMKT Only Audiences,14,500.0,425.0,Reduce 15%,3,ROAS intre 2.5 si 4.0.,2026-12-24,3.722,14028.26,10860.59,52209.58
-DGen - Automatizari + ViewThrough Conversions from 01.07.26,14,500.0,450.0,Reduce 10%,4,ROAS intre 4.0 si 5.0.,2026-12-24,4.199,7108.42,5503.3,29846.79
-DGen - Supraveghere,14,700.0,630.0,Reduce 10%,4,ROAS intre 4.0 si 5.0.,2026-12-24,4.17,11282.31,8734.69,47042.67
+DGen - RMKT Only Audiences,14,500.0,425.0,Reduce 15%,3,ROAS intre 2.5 si 4.0.,2026-12-24,3.684,14028.16,10860.51,51680.69
+DGen - Automatizari + ViewThrough Conversions from 01.07.26,14,500.0,450.0,Reduce 10%,4,ROAS intre 4.0 si 5.0.,2026-12-24,4.225,7108.41,5503.29,30035.55
+DGen - Supraveghere,14,700.0,630.0,Reduce 10%,4,ROAS intre 4.0 si 5.0.,2026-12-24,4.487,11281.27,8733.88,50622.13
 PMax - New - FotoVoltaice/Solare,10,2000.0,2000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2026-12-24,8.909,2535.85,1963.24,22592.33
-PMax - New - Sisteme Alarma,10,1800.0,1800.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2026-12-24,11.131,6694.13,5182.56,74510.69
+PMax - New - Sisteme Alarma,10,1800.0,1800.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2026-12-24,11.175,6694.13,5182.56,74805.88
 NEW - DSA - Automatizari Porti - No Accesories,2,2000.0,2000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2026-12-24,10.43,1496.47,1158.56,15607.48
 June 2024 - Search - Automatizari - tROAS + AiMax,2,3000.0,3000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2026-12-24,9.984,1957.61,1515.57,19545.35
-PMax - Catch All - Shopping Only - No  Brand - Low tROAS,10,3300.0,3300.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2026-12-24,12.62,18211.18,14098.97,229816.78
-June 2024 - Search - Accesorii Supraveghere - tROAS + AiMax,2,3000.0,3000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2026-12-24,5.051,3793.14,2936.63,19158.18
+PMax - Catch All - Shopping Only - No  Brand - Low tROAS,10,3300.0,3300.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2026-12-24,12.707,18211.57,14099.28,231415.53
+June 2024 - Search - Accesorii Supraveghere - tROAS + AiMax,2,3000.0,3000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2026-12-24,5.051,3793.14,2936.63,19158.19
 June 2024 - Search - Supraveghere + Brands - tROAS,2,3000.0,3000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2026-12-24,8.705,2990.36,2315.12,26031.33
 PMax - Scule si Unelte,10,4000.0,4000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2026-12-24,9.781,9196.43,7119.82,89952.15
-Brand Protect,2,1500.0,1650.0000000000002,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,12.791,10527.38,8150.23,134656.0
+Brand Protect,2,1500.0,1650.0000000000002,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,13.465,10527.38,8150.23,141754.55
 Caut Instalare,2,1000.0,1000.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2026-12-24,22.743,136.87,105.97,3112.92
-PMax - New - Supraveghere Video,10,10000.0,10000.0,Hold,6,Fara trigger de ajustare.,2026-12-24,6.315,116127.24,89904.96,733373.76
-PMax - New - Automatizari Porti,10,4500.0,4500.0,Hold,6,Fara trigger de ajustare.,2026-12-24,5.982,37570.97,29087.2,224753.38
-PMax - New - Interfoane,10,1800.0,1980.0000000000002,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,10.942,14013.63,10849.26,153337.55
-PMax - New - SmartHome,10,2000.0,2200.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,13.052,15488.79,11991.32,202161.02
-PMax - Purchase - Accesorii,10,3300.0,3630.0000000000005,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,9.998,24852.51,19240.65,248480.96
+PMax - New - Supraveghere Video,10,10000.0,10000.0,Hold,6,Fara trigger de ajustare.,2026-12-24,6.342,116129.94,89907.05,736545.06
+PMax - New - Automatizari Porti,10,4500.0,4500.0,Hold,6,Fara trigger de ajustare.,2026-12-24,5.997,37570.18,29086.59,225299.34
+PMax - New - Interfoane,10,1800.0,1980.0000000000002,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,11.109,14013.63,10849.26,155681.15
+PMax - New - SmartHome,10,2000.0,2200.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,13.191,15488.79,11991.32,204305.58
+PMax - Purchase - Accesorii,10,3300.0,3630.0000000000005,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,10.072,24854.43,19242.14,250326.17
 NEW - DSA - Supraveghere - No Accesories,2,1000.0,1000.0,Hold,6,Fara trigger de ajustare.,2026-12-24,5.942,8846.55,6848.94,52569.08
 June 2024 - Search - Interfoane - tROAS,2,2000.0,2000.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2026-12-24,7.257,78.4,60.7,568.98
 June 2024 - Search - Fotovoltaice - tROAS,2,2000.0,2000.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2026-12-24,0.0,16.23,12.56,0.0
@@ -26,13 +26,13 @@ June 2024 - Search - Alarme - tROAS,2,2000.0,2000.0,Hold,6,Date insuficiente: sp
 June 2024 - Search - Acces Pontaj - tROAS,2,2000.0,2000.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2026-12-24,0.0,31.49,24.38,0.0
 June 2024 - Search - Sonorizari - tROAS,2,1000.0,1000.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2026-12-24,0.0,17.51,13.56,0.0
 June 2024 - Search - Smart Home - tROAS,2,300.0,300.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2026-12-24,5.532,25.49,19.73,140.98
-PMax - New - Alarme antiincendiu,10,1100.0,1210.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,7.261,13416.61,10387.05,97420.28
-PMax - New - Control Acces,10,1000.0,1100.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,10.537,12994.28,10060.09,136915.61
-PMax - New - Accesorii Supraveghere,10,3300.0,3630.0000000000005,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,8.989,86698.25,67121.23,779318.59
-PMax - New - Kituri Supraveghere,10,2500.0,2500.0,Hold,6,Fara trigger de ajustare.,2026-12-24,5.538,29611.79,22925.25,163980.75
-PMax - New - Sonorizari,10,500.0,550.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,10.873,7758.71,6006.75,84363.26
+PMax - New - Alarme antiincendiu,10,1100.0,1210.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,7.327,13416.57,10387.02,98300.07
+PMax - New - Control Acces,10,1000.0,1100.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,10.563,12994.28,10060.09,137255.6
+PMax - New - Accesorii Supraveghere,10,3300.0,3630.0000000000005,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,9.051,86693.17,67117.29,784647.49
+PMax - New - Kituri Supraveghere,10,2500.0,2500.0,Hold,6,Fara trigger de ajustare.,2026-12-24,5.576,29611.6,22925.11,165110.37
+PMax - New - Sonorizari,10,500.0,550.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,10.93,7758.71,6006.75,84801.25
 DGen - All other categories,14,350.0,350.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2026-12-24,5.434,555.75,430.26,3019.73
-PMax - Poor Products - Shopping - LOW ROAS,10,1400.0,1540.0000000000002,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,10.668,29876.97,23130.55,318736.92
+PMax - Poor Products - Shopping - LOW ROAS,10,1400.0,1540.0000000000002,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,10.807,29876.72,23130.36,322864.78
 DGen - RMKT - BF Promo,14,600.0,600.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2026-12-24,0.0,0.0,0.0,0.0
 PMax - Promo BF 2025 - Shopping Only,10,1800.0,1800.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2026-12-24,0.0,0.0,0.0,0.0
-PMax - Top Products last 14 days - Feed Only,10,2000.0,2200.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,8.147,38998.94,30192.72,317738.46
+PMax - Top Products last 14 days - Feed Only,10,2000.0,2200.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2026-12-24,8.174,38996.16,30190.57,318753.46
