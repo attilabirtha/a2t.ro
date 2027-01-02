@@ -1,8 +1,8 @@
 campaign,channel,current_budget,recommended_budget,recommendation,priority,reason,report_date,roas_30d,spend_30d,spend_mtd_est,conv_value_30d
 DGen - RMKT Only Audiences,14,500.0,400.0,Reduce 20%,2,ROAS sub 2.5.,2027-01-02,2.287,9696.23,625.56,22173.38
-DGen - Automatizari + ViewThrough Conversions from 01.07.26,14,500.0,425.0,Reduce 15%,3,ROAS intre 2.5 si 4.0.,2027-01-02,3.375,5583.2,360.21,18846.05
+DGen - Automatizari + ViewThrough Conversions from 01.07.26,14,500.0,425.0,Reduce 15%,3,ROAS intre 2.5 si 4.0.,2027-01-02,3.451,5583.23,360.21,19267.84
 June 2024 - Search - Supraveghere - Generic - tROAS + AIMax - test 19.03.26,2,4000.0,3400.0,Reduce 15%,3,ROAS intre 2.5 si 4.0.,2027-01-02,3.422,5869.3,378.66,20085.54
-DGen - Promo - NO RMKT - tROAS - PUR,14,150.0,127.5,Reduce 15%,3,ROAS intre 2.5 si 4.0.,2027-01-02,2.649,4438.84,286.38,11759.46
+DGen - Promo - NO RMKT - tROAS - PUR,14,150.0,127.5,Reduce 15%,3,ROAS intre 2.5 si 4.0.,2027-01-02,2.649,4438.85,286.38,11759.46
 Brand Protect,2,1500.0,1500.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,18.89,8497.54,548.23,160521.29
 PMax - New - FotoVoltaice/Solare,10,2000.0,2000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,10.247,1862.32,120.15,19084.03
 PMax - New - Automatizari Porti,10,4500.0,4500.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,6.365,24767.09,1597.88,157652.39
@@ -10,13 +10,13 @@ PMax - New - Sisteme Alarma,10,1800.0,1800.0,Hold / Preventive cap,5,Buget > 5x 
 PMax - Purchase - Accesorii,10,3300.0,3300.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,10.099,12964.71,836.43,130927.59
 NEW - DSA - Automatizari Porti - No Accesories,2,2000.0,2000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,8.466,1328.59,85.72,11247.56
 June 2024 - Search - Automatizari - tROAS + AiMax,2,3000.0,3000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,10.359,1820.38,117.44,18856.38
-PMax - Catch All - Shopping Only - No  Brand - Low tROAS,10,3300.0,3300.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,13.393,17407.03,1123.03,233125.15
-June 2024 - Search - Accesorii Supraveghere - tROAS + AiMax,2,3000.0,3000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,5.079,3964.43,255.77,20136.68
-June 2024 - Search - Supraveghere + Brands - tROAS,2,3000.0,3000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,8.412,2968.1,191.49,24968.5
-PMax - Scule si Unelte,10,4000.0,4000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,9.913,7385.94,476.51,73219.71
+PMax - Catch All - Shopping Only - No  Brand - Low tROAS,10,3300.0,3300.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,13.399,17407.03,1123.03,233244.58
+June 2024 - Search - Accesorii Supraveghere - tROAS + AiMax,2,3000.0,3000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,5.08,3964.43,255.77,20140.12
+June 2024 - Search - Supraveghere + Brands - tROAS,2,3000.0,3000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,8.413,2968.1,191.49,24971.25
+PMax - Scule si Unelte,10,4000.0,4000.0,Hold / Preventive cap,5,Buget > 5x spend mediu zilnic 30d.,2027-01-02,9.914,7385.97,476.51,73222.12
 Caut Instalare,2,1000.0,1000.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2027-01-02,79.905,28.26,1.82,2258.1
-PMax - New - Supraveghere Video,10,10000.0,10000.0,Hold,6,Fara trigger de ajustare.,2027-01-02,5.279,100632.61,6492.43,531192.74
-PMax - New - Interfoane,10,1800.0,1980.0000000000002,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2027-01-02,7.914,11877.9,766.32,94006.28
+PMax - New - Supraveghere Video,10,10000.0,10000.0,Hold,6,Fara trigger de ajustare.,2027-01-02,5.28,100635.95,6492.64,531319.74
+PMax - New - Interfoane,10,1800.0,1980.0000000000002,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2027-01-02,7.915,11877.9,766.32,94007.84
 PMax - New - SmartHome,10,2000.0,2200.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2027-01-02,11.507,14071.68,907.85,161918.99
 NEW - DSA - Supraveghere - No Accesories,2,1000.0,1000.0,Hold,6,Fara trigger de ajustare.,2027-01-02,6.493,7663.16,494.4,49753.32
 June 2024 - Search - Interfoane - tROAS,2,2000.0,2000.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2027-01-02,6.302,90.29,5.83,568.98
@@ -27,12 +27,12 @@ June 2024 - Search - Sonorizari - tROAS,2,1000.0,1000.0,Hold,6,Date insuficiente
 June 2024 - Search - Smart Home - tROAS,2,300.0,300.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2027-01-02,5.234,26.93,1.74,140.98
 PMax - New - Alarme antiincendiu,10,1100.0,1100.0,Hold,6,Fara trigger de ajustare.,2027-01-02,6.587,9986.08,644.26,65781.94
 PMax - New - Control Acces,10,1000.0,1100.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2027-01-02,10.055,10896.83,703.02,109567.18
-PMax - New - Accesorii Supraveghere,10,3300.0,3630.0000000000005,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2027-01-02,10.067,67520.15,4356.14,679696.53
+PMax - New - Accesorii Supraveghere,10,3300.0,3630.0000000000005,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2027-01-02,10.067,67520.56,4356.17,679703.75
 PMax - New - Kituri Supraveghere,10,2500.0,2500.0,Hold,6,Fara trigger de ajustare.,2027-01-02,6.75,20857.25,1345.63,140784.01
 PMax - New - Sonorizari,10,500.0,550.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2027-01-02,11.338,6915.4,446.16,78409.08
 DGen - All other categories,14,350.0,350.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2027-01-02,5.955,246.32,15.89,1466.93
-DGen - Supraveghere,14,700.0,700.0,Hold,6,Fara trigger de ajustare.,2027-01-02,5.175,8505.84,548.76,44021.28
-PMax - Poor Products - Shopping - LOW ROAS,10,1400.0,1540.0000000000002,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2027-01-02,11.005,29837.43,1925.0,328351.16
+DGen - Supraveghere,14,700.0,700.0,Hold,6,Fara trigger de ajustare.,2027-01-02,5.175,8505.86,548.77,44021.28
+PMax - Poor Products - Shopping - LOW ROAS,10,1400.0,1540.0000000000002,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2027-01-02,11.016,29837.82,1925.02,328681.36
 DGen - RMKT - BF Promo,14,600.0,600.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2027-01-02,0.0,0.0,0.0,0.0
 PMax - Promo BF 2025 - Shopping Only,10,1800.0,1800.0,Hold,6,Date insuficiente: spend_30d sub pragul minim.,2027-01-02,0.0,0.0,0.0,0.0
-PMax - Top Products last 14 days - Feed Only,10,2000.0,2200.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2027-01-02,7.261,34879.53,2250.29,253276.38
+PMax - Top Products last 14 days - Feed Only,10,2000.0,2200.0,Increase up to 10%,6,ROAS > 7.0 si cont sub pacing.,2027-01-02,7.264,34879.53,2250.29,253379.87
